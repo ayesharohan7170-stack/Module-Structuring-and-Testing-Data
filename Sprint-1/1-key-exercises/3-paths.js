@@ -17,7 +17,17 @@ console.log(`The base part of ${filePath} is ${base}`);
 // Create a variable to store the dir part of the filePath variable
 // Create a variable to store the ext part of the variable
 
-const dir = ;
-const ext = ;
+const dir = filePath.substring(0, lastSlashIndex);
+const ext = base.substring(base.lastIndexOf("."));
+
+console.log(`The dir part of ${filePath} is ${dir}`);
+console.log(`The ext part of ${filePath} is ${ext}`);
+
 
 // https://www.google.com/search?q=slice+mdn
+// What does lastIndexOf("/") return, and why are we using it?
+
+// What is the difference between substring() and slice()?
+// Why are we using lastIndexOf(".") to extract the file extension?
+// What happens if the file has no extension?
+// Test your solution with a file path containing multiple folders and a different file extension.
