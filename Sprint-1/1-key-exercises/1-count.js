@@ -35,7 +35,7 @@ count = count + 1;
 // console.log(age)   it will print 23 now
 
 // we cannot use this same procedure for const bcz we cannot re assign it once it 
-// has been created.
+// has been created..
 
 // Can you declare a variable using let without assigning an initial value? What happens if you try this with const?
 //  Yes, we can declare it without a value. It shows undefined because it's empty for now,
