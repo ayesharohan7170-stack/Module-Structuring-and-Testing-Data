@@ -25,3 +25,9 @@ console.log(`The ext part of ${filePath} is ${ext}`);
 
 
 // https://www.google.com/search?q=slice+mdn
+// What does lastIndexOf("/") return, and why are we using it?
+
+// What is the difference between substring() and slice()?
+// Why are we using lastIndexOf(".") to extract the file extension?
+// What happens if the file has no extension?
+// Test your solution with a file path containing multiple folders and a different file extension.
