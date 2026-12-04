@@ -14,16 +14,15 @@
 // =============> write your explanation here
 // =============> write your new code here
 
-// The originsl code gives an error because the string is declared twice.
+// The original code gives an error because the string is declared twice.
 // This causes a SyntaxError: Identifier 'str' has already been declared.
 
 
-
-// 1- here first I change the name of our variable because str is an build-in function and we can't name a variable like this.
+// 1-here we are declaring a variable and giving a parameter with same name.
 // 2- then I call the function with an string input.
 // 3- The function takes the first character of the string.
 // 4- then converts it to uppercase using toUpperCase(), and then adds the remaining characters using slice(1).
-//5-  Atlast the function returns the capitalised string "Hobby".
+// 5-  At last the function returns the capitalised string "Hobby".
 
 function capitalise(str) {
   let x = `${str[0].toUpperCase()}${str.slice(1)}`;
