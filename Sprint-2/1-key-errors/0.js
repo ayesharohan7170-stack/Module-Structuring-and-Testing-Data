@@ -15,7 +15,7 @@
 // =============> write your new code here
 
 // The original code gives an error because the string is declared twice.
-// This causes a SyntaxError: Identifier 'str' has already been declared.
+// This causes a SyntaxError: Identifier 'str' has already been declared. 
 
 
 // 1-here we are declaring a variable and giving a parameter with same name.
